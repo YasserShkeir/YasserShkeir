@@ -1,0 +1,106 @@
+{
+  "updated": "2026-12-03",
+  "pypi": {
+    "last_30_days": {
+      "django-smart-ratelimit": 68460,
+      "django-safe-migrations": 15252,
+      "django-quickset": 77
+    },
+    "last_180_days": 365851,
+    "weeks": [
+      {
+        "start": "2026-09-03",
+        "end": "2026-09-09",
+        "downloads": 12503
+      },
+      {
+        "start": "2026-09-10",
+        "end": "2026-09-16",
+        "downloads": 12860
+      },
+      {
+        "start": "2026-09-17",
+        "end": "2026-09-23",
+        "downloads": 12053
+      },
+      {
+        "start": "2026-09-24",
+        "end": "2026-09-30",
+        "downloads": 12383
+      },
+      {
+        "start": "2026-10-01",
+        "end": "2026-10-07",
+        "downloads": 13022
+      },
+      {
+        "start": "2026-10-08",
+        "end": "2026-10-14",
+        "downloads": 17159
+      },
+      {
+        "start": "2026-10-15",
+        "end": "2026-10-21",
+        "downloads": 15534
+      },
+      {
+        "start": "2026-10-22",
+        "end": "2026-10-28",
+        "downloads": 15154
+      },
+      {
+        "start": "2026-10-29",
+        "end": "2026-11-04",
+        "downloads": 12158
+      },
+      {
+        "start": "2026-11-05",
+        "end": "2026-11-11",
+        "downloads": 14552
+      },
+      {
+        "start": "2026-11-12",
+        "end": "2026-11-18",
+        "downloads": 20937
+      },
+      {
+        "start": "2026-11-19",
+        "end": "2026-11-25",
+        "downloads": 20069
+      },
+      {
+        "start": "2026-11-26",
+        "end": "2026-12-02",
+        "downloads": 24021
+      }
+    ]
+  },
+  "github": {
+    "stars": 169,
+    "repo_stars": {
+      "API-Prediction": 0,
+      "b12-application": 0,
+      "django-safe-migrations": 61,
+      "django-smart-ratelimit": 94,
+      "DynamicProgrammingPractice": 1,
+      "Fallah": 0,
+      "glossbeam-open": 6,
+      "homebrew-torpor": 0,
+      "ltm-agent": 0,
+      "OSS": 0,
+      "quickset": 2,
+      "react-native-skeleton-placeholder": 0,
+      "signalbox": 0,
+      "sluice": 4,
+      "spotter-eld-trip-planner": 0,
+      "spotter-fuel-router": 0,
+      "torpor": 1,
+      "YasserShkeir": 0
+    },
+    "followers": 23,
+    "release_downloads": {
+      "quickset": 2,
+      "torpor": 45
+    }
+  }
+}
