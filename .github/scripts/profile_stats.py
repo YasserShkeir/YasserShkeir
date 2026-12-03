@@ -42,7 +42,9 @@ PROJECTS = [
 ]
 PACKAGES = [p["pypi"] for p in PROJECTS if "pypi" in p]
 # Below these, a number is left off the line rather than shown small.
-SHOW_DOWNLOADS_FROM, SHOW_STARS_FROM = 25, 5
+SHOW_DOWNLOADS_FROM, SHOW_STARS_FROM = 10, 10  # the same cut-off as yasser-shkeir.com
+# Checksums and signatures carry their own download counts; count only the app or package.
+CHECKSUM = re.compile(r"\.(sha256|sha512|md5|asc|sig|pem|txt)$", re.I)
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "stats"
@@ -89,6 +91,7 @@ def github_stats() -> dict:
     release_downloads = {}
     for repo in repos:
         assets = [a for rel in github(f"repos/{USER}/{repo['name']}/releases?per_page=100") for a in rel["assets"]]
+        assets = [a for a in assets if not CHECKSUM.search(a["name"])]
         total = sum(a["download_count"] for a in assets)
         if total:
             release_downloads[repo["name"]] = total
