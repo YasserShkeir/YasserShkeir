@@ -9,7 +9,7 @@ I started in biochemistry and pre-med before moving into computer science. I did
 [Portfolio](https://www.yasser-shkeir.com/work) · [Résumé](https://www.yasser-shkeir.com/resume) · [LinkedIn](https://www.linkedin.com/in/yasser-shkeir/) · [Email](mailto:shkeiryasser@gmail.com)
 
 <!-- stats:start -->
-<a href="https://pypi.org/user/YasserShkeir/">
+<a href="https://pypi.org/user/shkeiryasser/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="stats/card-dark.svg">
     <img alt="83,789 PyPI downloads in the last 30 days (django-smart-ratelimit 68,460, django-safe-migrations 15,252, django-quickset 77); 169 GitHub stars; 23 followers; 31 app and release downloads. Updated 3 Dec 2026." src="stats/card-light.svg" width="100%">

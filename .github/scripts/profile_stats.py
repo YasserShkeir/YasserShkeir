@@ -21,6 +21,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 USER = "YasserShkeir"
+PYPI_USER = "shkeiryasser"
 CHART_WEEKS = 13
 
 # The README's "Open source" list. The script orders it by use (PyPI downloads in
@@ -223,7 +224,7 @@ def readme_block(stats: dict) -> str:
     )
     return (
         "<!-- stats:start -->\n"
-        f'<a href="https://pypi.org/user/{USER}/">\n'
+        f'<a href="https://pypi.org/user/{PYPI_USER}/">\n'
         "  <picture>\n"
         '    <source media="(prefers-color-scheme: dark)" srcset="stats/card-dark.svg">\n'
         f'    <img alt="{escape(alt, {chr(34): "&quot;"})}" src="stats/card-light.svg" width="100%">\n'
