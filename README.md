@@ -12,7 +12,7 @@ I started in biochemistry and pre-med before moving into computer science. I did
 <a href="https://pypi.org/user/shkeiryasser/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="stats/card-dark.svg">
-    <img alt="86,085 PyPI downloads in the last 30 days (django-smart-ratelimit 71,209, django-safe-migrations 14,760, django-quickset 116); 178 GitHub stars; 23 followers; 31 app and release downloads. Updated 7 Dec 2026." src="stats/card-light.svg" width="100%">
+    <img alt="90,877 PyPI downloads in the last 30 days (django-smart-ratelimit 75,350, django-safe-migrations 15,408, django-quickset 119); 179 GitHub stars; 23 followers; 31 app and release downloads. Updated 8 Dec 2026." src="stats/card-light.svg" width="100%">
   </picture>
 </a>
 <!-- stats:end -->
@@ -30,9 +30,9 @@ I started in biochemistry and pre-med before moving into computer science. I did
 ## Open source
 
 <!-- projects:start -->
-- **[django-smart-ratelimit](https://github.com/YasserShkeir/django-smart-ratelimit)** — Rate limiting for Django, with sync and async support and several storage backends. <sub>71,209 downloads last month, 94 stars</sub>
-- **[django-safe-migrations](https://github.com/YasserShkeir/django-safe-migrations)** — Checks Django migrations for operations that can lock tables or cause downtime. <sub>14,760 downloads last month, 70 stars</sub>
-- **[quickset](https://github.com/YasserShkeir/quickset)** — Serves a Django-Bolt read route from SQL captured once, in Python or from Rust, with the same response as before. <sub>116 downloads last month</sub>
+- **[django-smart-ratelimit](https://github.com/YasserShkeir/django-smart-ratelimit)** — Rate limiting for Django, with sync and async support and several storage backends. <sub>75,350 downloads last month, 94 stars</sub>
+- **[django-safe-migrations](https://github.com/YasserShkeir/django-safe-migrations)** — Checks Django migrations for operations that can lock tables or cause downtime. <sub>15,408 downloads last month, 71 stars</sub>
+- **[quickset](https://github.com/YasserShkeir/quickset)** — Serves a Django-Bolt read route from SQL captured once, in Python or from Rust, with the same response as before. <sub>119 downloads last month</sub>
 - **[Torpor](https://github.com/YasserShkeir/torpor)** — A Swift menu bar app that measures Claude Code session memory and hibernates idle sessions. <sub>29 downloads</sub>
 - **[Glossbeam open edition](https://github.com/YasserShkeir/glossbeam-open)** — The open-source Glossbeam for Mac: select text and the answer opens beside it, with your own Anthropic or OpenAI key.
 - **[Sluice](https://github.com/YasserShkeir/sluice)** — A local tool for inspecting and searching the API traffic from your own SaaS apps.
