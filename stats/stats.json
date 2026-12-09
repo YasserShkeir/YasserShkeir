@@ -1,94 +1,95 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "pypi": {
     "last_30_days": {
-      "django-smart-ratelimit": 75350,
-      "django-safe-migrations": 15408,
-      "django-quickset": 119
+      "django-smart-ratelimit": 78951,
+      "django-safe-migrations": 16498,
+      "django-quickset": 121
     },
-    "last_180_days": 374697,
+    "last_180_days": 377784,
     "weeks": [
       {
-        "start": "2026-09-08",
-        "end": "2026-09-14",
-        "downloads": 13992
+        "start": "2026-09-09",
+        "end": "2026-09-15",
+        "downloads": 13237
       },
       {
-        "start": "2026-09-15",
-        "end": "2026-09-21",
-        "downloads": 11624
+        "start": "2026-09-16",
+        "end": "2026-09-22",
+        "downloads": 11674
       },
       {
-        "start": "2026-09-22",
-        "end": "2026-09-28",
-        "downloads": 12167
+        "start": "2026-09-23",
+        "end": "2026-09-29",
+        "downloads": 12224
       },
       {
-        "start": "2026-09-29",
-        "end": "2026-10-05",
-        "downloads": 12598
+        "start": "2026-09-30",
+        "end": "2026-10-06",
+        "downloads": 13278
       },
       {
-        "start": "2026-10-06",
-        "end": "2026-10-12",
-        "downloads": 16496
+        "start": "2026-10-07",
+        "end": "2026-10-13",
+        "downloads": 16686
       },
       {
-        "start": "2026-10-13",
-        "end": "2026-10-19",
-        "downloads": 14942
+        "start": "2026-10-14",
+        "end": "2026-10-20",
+        "downloads": 15220
       },
       {
-        "start": "2026-10-20",
-        "end": "2026-10-26",
-        "downloads": 15789
+        "start": "2026-10-21",
+        "end": "2026-10-27",
+        "downloads": 15277
       },
       {
-        "start": "2026-10-27",
-        "end": "2026-11-02",
-        "downloads": 13560
+        "start": "2026-10-28",
+        "end": "2026-11-03",
+        "downloads": 12438
       },
       {
-        "start": "2026-11-03",
-        "end": "2026-11-09",
-        "downloads": 13155
+        "start": "2026-11-04",
+        "end": "2026-11-10",
+        "downloads": 14828
       },
       {
-        "start": "2026-11-10",
-        "end": "2026-11-16",
-        "downloads": 16622
+        "start": "2026-11-11",
+        "end": "2026-11-17",
+        "downloads": 18054
       },
       {
-        "start": "2026-11-17",
-        "end": "2026-11-23",
-        "downloads": 21909
+        "start": "2026-11-18",
+        "end": "2026-11-24",
+        "downloads": 21223
       },
       {
-        "start": "2026-11-24",
-        "end": "2026-11-30",
-        "downloads": 18904
+        "start": "2026-11-25",
+        "end": "2026-12-01",
+        "downloads": 20225
       },
       {
-        "start": "2026-12-01",
-        "end": "2026-12-07",
-        "downloads": 30066
+        "start": "2026-12-02",
+        "end": "2026-12-08",
+        "downloads": 30042
       }
     ]
   },
   "github": {
-    "stars": 179,
+    "stars": 182,
     "repo_stars": {
       "API-Prediction": 0,
       "b12-application": 0,
-      "django-safe-migrations": 71,
+      "django-safe-migrations": 73,
       "django-smart-ratelimit": 94,
       "DynamicProgrammingPractice": 1,
       "Fallah": 0,
       "glossbeam-open": 6,
       "homebrew-torpor": 0,
+      "lendloop": 0,
       "ltm-agent": 0,
       "OSS": 0,
-      "quickset": 2,
+      "quickset": 3,
       "react-native-skeleton-placeholder": 0,
       "signalbox": 0,
       "sluice": 4,
@@ -100,7 +101,7 @@
     "followers": 23,
     "release_downloads": {
       "quickset": 2,
-      "torpor": 29
+      "torpor": 30
     }
   }
 }
