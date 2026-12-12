@@ -1,38 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="272" viewBox="0 0 840 272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" style="font-variant-numeric: tabular-nums">
 <rect x="0.5" y="0.5" width="839" height="271" rx="12" fill="#0d1117" stroke="#3d444d"/>
 <text x="28" y="44" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">PyPI downloads, last 30 days</text>
-<text x="28" y="94" font-size="44" font-weight="600" fill="#f0f6fc" text-anchor="start">102,481</text>
-<text x="28" y="118" font-size="13" font-weight="400" fill="#9198a1" text-anchor="start">385,935 in the last six months</text>
+<text x="28" y="94" font-size="44" font-weight="600" fill="#f0f6fc" text-anchor="start">105,042</text>
+<text x="28" y="118" font-size="13" font-weight="400" fill="#9198a1" text-anchor="start">390,306 in the last six months</text>
 <text x="28" y="152" font-size="13" font-weight="400" fill="#f0f6fc" text-anchor="start">django-smart-ratelimit</text>
 <rect x="196" y="143" width="126" height="8" rx="2" fill="#8f9bff"/>
-<text x="400" y="152" font-size="13" font-weight="400" fill="#f0f6fc" text-anchor="end">85,397</text>
+<text x="400" y="152" font-size="13" font-weight="400" fill="#f0f6fc" text-anchor="end">87,691</text>
 <text x="28" y="176" font-size="13" font-weight="400" fill="#f0f6fc" text-anchor="start">django-safe-migrations</text>
 <rect x="196" y="167" width="25" height="8" rx="2" fill="#8f9bff"/>
-<text x="400" y="176" font-size="13" font-weight="400" fill="#f0f6fc" text-anchor="end">16,815</text>
+<text x="400" y="176" font-size="13" font-weight="400" fill="#f0f6fc" text-anchor="end">17,064</text>
 <text x="28" y="200" font-size="13" font-weight="400" fill="#f0f6fc" text-anchor="start">django-quickset</text>
 <rect x="196" y="191" width="2" height="8" rx="2" fill="#8f9bff"/>
-<text x="400" y="200" font-size="13" font-weight="400" fill="#f0f6fc" text-anchor="end">269</text>
+<text x="400" y="200" font-size="13" font-weight="400" fill="#f0f6fc" text-anchor="end">287</text>
 <text x="448" y="44" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">PyPI downloads per week, last 13 weeks</text>
-<path d="M448.0,178 V137.9 Q448.0,133.9 452.0,133.9 H468.3 Q472.3,133.9 472.3,137.9 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
-<path d="M476.3,178 V141.0 Q476.3,137.0 480.3,137.0 H496.6 Q500.6,137.0 500.6,141.0 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
-<path d="M504.6,178 V137.2 Q504.6,133.2 508.6,133.2 H524.9 Q528.9,133.2 528.9,137.2 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
-<path d="M532.9,178 V135.5 Q532.9,131.5 536.9,131.5 H553.2 Q557.2,131.5 557.2,135.5 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
-<path d="M561.2,178 V121.7 Q561.2,117.7 565.2,117.7 H581.5 Q585.5,117.7 585.5,121.7 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
-<path d="M589.5,178 V125.2 Q589.5,121.2 593.5,121.2 H609.8 Q613.8,121.2 613.8,125.2 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
-<path d="M617.8,178 V129.3 Q617.8,125.3 621.8,125.3 H638.2 Q642.2,125.3 642.2,129.3 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
-<path d="M646.2,178 V141.4 Q646.2,137.4 650.2,137.4 H666.5 Q670.5,137.4 670.5,141.4 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
-<path d="M674.5,178 V130.2 Q674.5,126.2 678.5,126.2 H694.8 Q698.8,126.2 698.8,130.2 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
-<path d="M702.8,178 V103.6 Q702.8,99.6 706.8,99.6 H723.1 Q727.1,99.6 727.1,103.6 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
-<path d="M731.1,178 V117.9 Q731.1,113.9 735.1,113.9 H751.4 Q755.4,113.9 755.4,117.9 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
-<path d="M759.4,178 V87.4 Q759.4,83.4 763.4,83.4 H779.7 Q783.7,83.4 783.7,87.4 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
+<path d="M448.0,178 V140.0 Q448.0,136.0 452.0,136.0 H468.3 Q472.3,136.0 472.3,140.0 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
+<path d="M476.3,178 V140.1 Q476.3,136.1 480.3,136.1 H496.6 Q500.6,136.1 500.6,140.1 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
+<path d="M504.6,178 V138.4 Q504.6,134.4 508.6,134.4 H524.9 Q528.9,134.4 528.9,138.4 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
+<path d="M532.9,178 V135.9 Q532.9,131.9 536.9,131.9 H553.2 Q557.2,131.9 557.2,135.9 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
+<path d="M561.2,178 V120.2 Q561.2,116.2 565.2,116.2 H581.5 Q585.5,116.2 585.5,120.2 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
+<path d="M589.5,178 V130.6 Q589.5,126.6 593.5,126.6 H609.8 Q613.8,126.6 613.8,130.6 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
+<path d="M617.8,178 V129.8 Q617.8,125.8 621.8,125.8 H638.2 Q642.2,125.8 642.2,129.8 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
+<path d="M646.2,178 V141.8 Q646.2,137.8 650.2,137.8 H666.5 Q670.5,137.8 670.5,141.8 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
+<path d="M674.5,178 V128.4 Q674.5,124.4 678.5,124.4 H694.8 Q698.8,124.4 698.8,128.4 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
+<path d="M702.8,178 V105.6 Q702.8,101.6 706.8,101.6 H723.1 Q727.1,101.6 727.1,105.6 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
+<path d="M731.1,178 V119.3 Q731.1,115.3 735.1,115.3 H751.4 Q755.4,115.3 755.4,119.3 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
+<path d="M759.4,178 V85.5 Q759.4,81.5 763.4,81.5 H779.7 Q783.7,81.5 783.7,85.5 V178 Z" fill="#8f9bff" fill-opacity="0.4"/>
 <path d="M787.7,178 V80.0 Q787.7,76.0 791.7,76.0 H808.0 Q812.0,76.0 812.0,80.0 V178 Z" fill="#8f9bff"/>
-<text x="811.9999999999999" y="68.0" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="end">29,179 last week</text>
+<text x="811.9999999999999" y="68.0" font-size="12" font-weight="400" fill="#f0f6fc" text-anchor="end">29,834 last week</text>
 <line x1="448" y1="178.5" x2="812" y2="178.5" stroke="#262c35"/>
-<text x="448" y="198" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">Week of 11 Sep</text>
-<text x="812" y="198" font-size="12" font-weight="400" fill="#9198a1" text-anchor="end">to 10 Dec</text>
+<text x="448" y="198" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">Week of 12 Sep</text>
+<text x="812" y="198" font-size="12" font-weight="400" fill="#9198a1" text-anchor="end">to 11 Dec</text>
 <line x1="28" y1="214" x2="812" y2="214" stroke="#262c35"/>
-<text x="28" y="246" font-size="14" fill="#9198a1"><tspan font-size="18" font-weight="600" fill="#f0f6fc">184</tspan> GitHub stars</text>
+<text x="28" y="246" font-size="14" fill="#9198a1"><tspan font-size="18" font-weight="600" fill="#f0f6fc">188</tspan> GitHub stars</text>
 <text x="193" y="246" font-size="14" fill="#9198a1"><tspan font-size="18" font-weight="600" fill="#f0f6fc">23</tspan> followers</text>
 <text x="325" y="246" font-size="14" fill="#9198a1"><tspan font-size="18" font-weight="600" fill="#f0f6fc">36</tspan> app and release downloads</text>
-<text x="812" y="246" font-size="12" font-weight="400" fill="#9198a1" text-anchor="end">Updated 11 Dec 2026</text>
+<text x="812" y="246" font-size="12" font-weight="400" fill="#9198a1" text-anchor="end">Updated 12 Dec 2026</text>
 </svg>
