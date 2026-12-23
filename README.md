@@ -12,7 +12,7 @@ I started in biochemistry and pre-med before moving into computer science. I did
 <a href="https://pypi.org/user/shkeiryasser/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="stats/card-dark.svg">
-    <img alt="111,397 PyPI downloads in the last 30 days (django-smart-ratelimit 93,209, django-safe-migrations 17,840, django-quickset 348); 204 GitHub stars; 24 followers; 37 app and release downloads. Updated 22 Dec 2026." src="stats/card-light.svg" width="100%">
+    <img alt="118,180 PyPI downloads in the last 30 days (django-smart-ratelimit 99,425, django-safe-migrations 18,407, django-quickset 348); 205 GitHub stars; 24 followers; 38 app and release downloads. Updated 23 Dec 2026." src="stats/card-light.svg" width="100%">
   </picture>
 </a>
 <!-- stats:end -->
@@ -30,10 +30,10 @@ I started in biochemistry and pre-med before moving into computer science. I did
 ## Open source
 
 <!-- projects:start -->
-- **[django-smart-ratelimit](https://github.com/YasserShkeir/django-smart-ratelimit)** — Rate limiting for Django, with sync and async support and several storage backends. <sub>93,209 downloads last month, 112 stars</sub>
-- **[django-safe-migrations](https://github.com/YasserShkeir/django-safe-migrations)** — Checks Django migrations for operations that can lock tables or cause downtime. <sub>17,840 downloads last month, 77 stars</sub>
+- **[django-smart-ratelimit](https://github.com/YasserShkeir/django-smart-ratelimit)** — Rate limiting for Django, with sync and async support and several storage backends. <sub>99,425 downloads last month, 113 stars</sub>
+- **[django-safe-migrations](https://github.com/YasserShkeir/django-safe-migrations)** — Checks Django migrations for operations that can lock tables or cause downtime. <sub>18,407 downloads last month, 77 stars</sub>
 - **[quickset](https://github.com/YasserShkeir/quickset)** — Serves a Django-Bolt read route from SQL captured once, in Python or from Rust, with the same response as before. <sub>348 downloads last month</sub>
-- **[Torpor](https://github.com/YasserShkeir/torpor)** — A Swift menu bar app that measures Claude Code session memory and hibernates idle sessions. <sub>30 downloads</sub>
+- **[Torpor](https://github.com/YasserShkeir/torpor)** — A Swift menu bar app that measures Claude Code session memory and hibernates idle sessions. <sub>31 downloads</sub>
 - **[Glossbeam open edition](https://github.com/YasserShkeir/glossbeam-open)** — The open-source Glossbeam for Mac: select text and the answer opens beside it, with your own Anthropic or OpenAI key.
 - **[Sluice](https://github.com/YasserShkeir/sluice)** — A local tool for inspecting and searching the API traffic from your own SaaS apps.
 <!-- projects:end -->
