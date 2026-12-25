@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "pypi": {
     "last_30_days": {
-      "django-smart-ratelimit": 103431,
-      "django-safe-migrations": 18700,
+      "django-smart-ratelimit": 102259,
+      "django-safe-migrations": 18780,
       "django-quickset": 352
     },
-    "last_180_days": 415948,
+    "last_180_days": 416909,
     "weeks": [
       {
-        "start": "2026-09-24",
-        "end": "2026-09-30",
-        "downloads": 12383
+        "start": "2026-09-25",
+        "end": "2026-10-01",
+        "downloads": 12818
       },
       {
-        "start": "2026-10-01",
-        "end": "2026-10-07",
-        "downloads": 13022
+        "start": "2026-10-02",
+        "end": "2026-10-08",
+        "downloads": 13313
       },
       {
-        "start": "2026-10-08",
-        "end": "2026-10-14",
-        "downloads": 17159
+        "start": "2026-10-09",
+        "end": "2026-10-15",
+        "downloads": 17237
       },
       {
-        "start": "2026-10-15",
-        "end": "2026-10-21",
-        "downloads": 15534
+        "start": "2026-10-16",
+        "end": "2026-10-22",
+        "downloads": 16260
       },
       {
-        "start": "2026-10-22",
-        "end": "2026-10-28",
-        "downloads": 15154
+        "start": "2026-10-23",
+        "end": "2026-10-29",
+        "downloads": 15080
       },
       {
-        "start": "2026-10-29",
-        "end": "2026-11-04",
-        "downloads": 12158
+        "start": "2026-10-30",
+        "end": "2026-11-05",
+        "downloads": 11611
       },
       {
-        "start": "2026-11-05",
-        "end": "2026-11-11",
-        "downloads": 14552
+        "start": "2026-11-06",
+        "end": "2026-11-12",
+        "downloads": 14815
       },
       {
-        "start": "2026-11-12",
-        "end": "2026-11-18",
-        "downloads": 20937
+        "start": "2026-11-13",
+        "end": "2026-11-19",
+        "downloads": 22414
       },
       {
-        "start": "2026-11-19",
-        "end": "2026-11-25",
-        "downloads": 20069
+        "start": "2026-11-20",
+        "end": "2026-11-26",
+        "downloads": 18338
       },
       {
-        "start": "2026-11-26",
-        "end": "2026-12-02",
-        "downloads": 24021
+        "start": "2026-11-27",
+        "end": "2026-12-03",
+        "downloads": 27064
       },
       {
-        "start": "2026-12-03",
-        "end": "2026-12-09",
-        "downloads": 27641
+        "start": "2026-12-04",
+        "end": "2026-12-10",
+        "downloads": 29179
       },
       {
-        "start": "2026-12-10",
-        "end": "2026-12-16",
-        "downloads": 29032
+        "start": "2026-12-11",
+        "end": "2026-12-17",
+        "downloads": 26701
       },
       {
-        "start": "2026-12-17",
-        "end": "2026-12-23",
-        "downloads": 33707
+        "start": "2026-12-18",
+        "end": "2026-12-24",
+        "downloads": 31486
       }
     ]
   },
